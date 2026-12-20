@@ -9,4 +9,4 @@ I have internship experience with Spring Boot REST APIs, relational database que
 - [Daily Basket](https://github.com/raziya0727/category-) — Expo shopping interface with category navigation and cart state.
 - [Reorder Desk](https://github.com/raziya0727/reorder-desk) — AI-assisted Java full-stack inventory practice project.
 
-[LinkedIn](https://www.linkedin.com/in/raziya0727/)
+[Portfolio](https://shaik-raziya-sulthana.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/raziya0727/)
